@@ -1,0 +1,243 @@
+.contact-page {
+  overflow-x: clip;
+}
+
+.contact-page .contact-container {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding-inline: clamp(14px, 4vw, 20px);
+}
+
+.contact-page .contact-hero {
+  position: relative;
+  min-height: 54svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 112px 0 48px;
+  background:
+    linear-gradient(180deg, rgba(4, 11, 28, 0.76), rgba(4, 11, 28, 0.88)),
+    url("/contact-bg.jpg") center / cover no-repeat;
+}
+
+.contact-page .contact-hero-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-page .contact-hero h1 {
+  margin-bottom: 12px;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  color: #fff;
+}
+
+.contact-page .contact-hero p {
+  max-width: 62ch;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.contact-page .contact-main {
+  padding: 32px 0 88px;
+}
+
+.contact-page .contact-wrapper {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  gap: 24px;
+}
+
+.contact-page .contact-wrapper > * {
+  min-width: 0;
+}
+
+.contact-page .contact-form--contact-page,
+.contact-page .info-card,
+.contact-page .social-card {
+  border: 1px solid rgba(20, 90, 242, 0.08);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-md);
+}
+
+.contact-page .contact-form--contact-page {
+  width: 100%;
+  max-width: 100%;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.contact-page .form-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contact-page .form-group {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.contact-page .form-group label {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.contact-page .form-group input,
+.contact-page .form-group textarea,
+.contact-page .form-group select {
+  width: 100%;
+  max-width: 100%;
+  min-height: 52px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #fff;
+}
+
+.contact-page .form-group textarea {
+  min-height: 148px;
+  resize: vertical;
+}
+
+.contact-page .form-group input:focus,
+.contact-page .form-group textarea:focus,
+.contact-page .form-group select:focus {
+  outline: none;
+  border-color: rgba(20, 90, 242, 0.45);
+  box-shadow: 0 0 0 4px rgba(20, 90, 242, 0.1);
+}
+
+.contact-page .send-btn {
+  width: 100%;
+  min-height: 52px;
+  border: 0;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.contact-page .send-btn:disabled {
+  opacity: 0.72;
+}
+
+.contact-page .form-status {
+  min-height: 24px;
+  margin: 14px 0 0;
+}
+
+.contact-page .form-status.success {
+  color: #0f766e;
+}
+
+.contact-page .form-status.error {
+  color: #b42318;
+}
+
+.contact-page .contact-right {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-page .info-card,
+.contact-page .social-card {
+  padding: 22px;
+}
+
+.contact-page .info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-page .info-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 90, 242, 0.12);
+  color: var(--brand);
+}
+
+.contact-page .info-card h4,
+.contact-page .social-card h4 {
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.contact-page .info-card p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.contact-page .social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.contact-page .social-icons a {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(20, 90, 242, 0.1);
+  color: var(--brand-strong);
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-page .social-icons a:hover,
+.contact-page .social-icons a:focus-visible {
+  transform: translateY(-2px);
+  background: var(--brand);
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .contact-page .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-page .contact-hero {
+    min-height: 280px;
+    padding: 82px 0 30px;
+  }
+
+  .contact-page .contact-hero h1 {
+    font-size: clamp(2rem, 10vw, 3rem);
+    line-height: 1.05;
+  }
+
+  .contact-page .contact-hero p {
+    font-size: 0.98rem;
+  }
+
+  .contact-page .contact-main {
+    padding-top: 24px;
+  }
+
+  .contact-page .contact-form--contact-page,
+  .contact-page .info-card,
+  .contact-page .social-card {
+    padding: 20px;
+  }
+
+  .contact-page .form-row {
+    grid-template-columns: 1fr;
+  }
+}
