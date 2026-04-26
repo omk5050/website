@@ -1,0 +1,263 @@
+.about-page {
+  padding-bottom: 88px;
+}
+
+.about-hero {
+  position: relative;
+  min-height: 440px;
+  padding: 132px 20px 88px;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(7, 15, 36, 0.74), rgba(7, 15, 36, 0.9)),
+    url("/about-hero-bg.png") center / cover no-repeat;
+  transform: scale(1.04);
+}
+
+.about-hero h1,
+.about-hero p {
+  position: relative;
+  z-index: 1;
+}
+
+.about-hero h1 {
+  margin-bottom: 14px;
+  font-size: clamp(2.5rem, 4.6vw, 4rem);
+}
+
+.about-hero p {
+  margin: 0 auto;
+  max-width: 58ch;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.about-cards,
+.why-us,
+.team-section,
+.about-cta {
+  width: min(1160px, calc(100% - 40px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-cards {
+  margin-top: -24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-card,
+.why-card,
+.team-card {
+  border: 1px solid rgba(20, 90, 242, 0.08);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow-md);
+}
+
+.about-card {
+  padding: 30px;
+}
+
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.why-us {
+  padding: 72px 0 18px;
+}
+
+.why-us h2,
+.team-section h2 {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.why-subtitle,
+.team-subtitle {
+  max-width: 56ch;
+  margin-bottom: 28px;
+}
+
+.why-grid,
+.team-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.why-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.why-card {
+  padding: 24px;
+}
+
+.why-icon {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+}
+
+.team-section {
+  padding: 54px 0 0;
+}
+
+.team-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.team-card {
+  padding: 30px;
+}
+
+.team-avatar {
+  width: 68px;
+  height: 68px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.team-role {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--brand);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.team-desc {
+  margin-bottom: 16px;
+}
+
+.team-info {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.team-info li {
+  margin-bottom: 8px;
+}
+
+.about-cta {
+  margin-top: 54px;
+  padding: 36px;
+  border-radius: 34px;
+  background:
+    linear-gradient(135deg, rgba(20, 90, 242, 0.12), rgba(17, 182, 217, 0.12)),
+    rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(20, 90, 242, 0.08);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.about-cta p {
+  max-width: 54ch;
+  margin: 0 auto 24px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.cta-primary,
+.cta-secondary {
+  border-radius: 999px;
+}
+
+.cta-primary a,
+.cta-secondary a {
+  min-height: 50px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.cta-primary a {
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+  color: #fff;
+}
+
+.cta-secondary a {
+  background: rgba(20, 90, 242, 0.08);
+  color: var(--brand-strong);
+}
+
+@media (max-width: 900px) {
+  .about-hero {
+    min-height: 380px;
+    padding-top: 112px;
+    padding-bottom: 60px;
+  }
+
+  .about-cards,
+  .team-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    min-height: 300px;
+    padding: 92px 18px 42px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(2rem, 10vw, 2.9rem);
+    line-height: 1.05;
+  }
+
+  .about-hero p {
+    font-size: 1rem;
+  }
+
+  .about-cards,
+  .why-us,
+  .team-section,
+  .about-cta {
+    width: min(1160px, calc(100% - 28px));
+  }
+
+  .about-cards {
+    margin-top: 16px;
+  }
+
+  .about-card,
+  .why-card,
+  .team-card,
+  .about-cta {
+    padding: 22px;
+  }
+}
